@@ -6,6 +6,8 @@ This repository has samples for adding the X Pixel to your site.
 
 ## Samples
 
+- [HTML](html): plain HTML pages, no build step
+- [React](react): a single-page app with Vite and React Router
 - [Next.js](nextjs): App Router and TypeScript
 - [Next.js store](nextjs-store): an online store that sends content view, add to cart, checkout initiated, and purchase events
 

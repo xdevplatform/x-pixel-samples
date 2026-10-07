@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>X Pixel with HTML</title>
+    <!-- X conversion tracking base code -->
+    <script>
+      !function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+      },s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+      a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');
+      twq('config','YOUR_PIXEL_ID');
+    </script>
+    <!-- End X conversion tracking base code -->
+  </head>
+  <body>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+    </nav>
+    <h1>This is the Home page</h1>
+    <button id="buy" type="button">Buy $10</button>
+    <script>
+      document.getElementById('buy').addEventListener('click', function () {
+        twq('event', 'YOUR_PURCHASE_EVENT_ID', {
+          value: 10,
+          currency: 'USD',
+        });
+      });
+    </script>
+  </body>
+</html>
